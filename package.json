@@ -1,0 +1,13 @@
+{
+  "name": "awesome-launch-directories",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Where to launch an app in 2026: launch boards, startup directories and AI tool directories, generated from vibeking.fun/launch.",
+  "type": "module",
+  "scripts": {
+    "generate": "node generate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
